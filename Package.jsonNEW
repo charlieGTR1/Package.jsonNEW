@@ -1,0 +1,8 @@
+{
+  "name": "quit-anything-site",
+  "version": "1.0.0",
+  "dependencies": {
+    "stripe": "^11.10.0",
+    "firebase-admin": "^11.11.0"
+  }
+}
